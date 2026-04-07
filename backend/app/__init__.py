@@ -1,0 +1,1 @@
+"""WorkSim FastAPI application."""

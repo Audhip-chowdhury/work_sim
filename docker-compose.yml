@@ -1,0 +1,14 @@
+services:
+  db:
+    image: postgres:15-alpine
+    environment:
+      POSTGRES_USER: worksim
+      POSTGRES_PASSWORD: worksim
+      POSTGRES_DB: worksim
+    ports:
+      - "5432:5432"
+    volumes:
+      - worksim-pg:/var/lib/postgresql/data
+
+volumes:
+  worksim-pg:

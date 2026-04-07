@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+ENV/
+.env
+.env.local
+*.egg-info/
+dist/
+build/
+
+# Node
+node_modules/
+frontend/dist/
+*.log
+npm-debug.log*
+
+# IDE
+.idea/
+.vscode/
+*.swp
+.DS_Store
+
+# Alembic
+*.db
+
+# GCP / secrets
+*-credentials.json
+firebase-adminsdk*.json
+
+SimCash_Compensation_System_Design.md 
+WorkSim_System_Architecture.md 
+HR_Training_Platform_Design_Document%20(2).md 
+
